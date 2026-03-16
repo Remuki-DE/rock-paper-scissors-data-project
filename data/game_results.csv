@@ -1,0 +1,8 @@
+user move,computer move,results
+rock,rock,Tie
+rock,paper,Computer Win
+rock,paper,Computer Win
+rock,paper,Computer Win
+rock,scissors,User Win
+scissors,paper,User Win
+paper,paper,Tie
